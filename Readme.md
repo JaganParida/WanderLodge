@@ -1,6 +1,8 @@
 # WanderLodge
 
-Welcome to **WanderLodge**, a premium, full-stack vacation rental platform that connects travelers with extraordinary properties worldwide. Designed with top-tier UI/UX, seamless booking flows, and powerful host analytics, this platform delivers an end-to-end luxury hospitality experience.
+> A full-stack vacation rental platform connecting travelers with curated stays and giving hosts real-time booking analytics.
+
+**WanderLodge** delivers an end-to-end hospitality workflow featuring interactive property discovery, dynamic per-night pricing, instant reservations, and a dedicated host management suite.
 
 ## 🛑 Copyright & Usage Notice
 **STRICTLY CONFIDENTIAL AND PROPRIETARY**
