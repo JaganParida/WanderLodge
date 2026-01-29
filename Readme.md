@@ -5,8 +5,8 @@
 **WanderLodge** delivers an end-to-end hospitality workflow featuring interactive property discovery, dynamic per-night pricing, instant reservations, and a dedicated host management suite.
 
 ## 🛑 Copyright & Usage Notice
-**STRICTLY CONFIDENTIAL AND PROPRIETARY**
-Forking, cloning, copying, or distributing this repository in any form is **strictly prohibited**. All rights reserved.
+
+> **Strictly Confidential & Proprietary** — Forking, cloning, copying, or distributing this repository in any form is strictly prohibited. All rights reserved.
 
 ---
 
