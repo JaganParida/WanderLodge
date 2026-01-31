@@ -13,9 +13,9 @@
 ## 🌟 Platform Features
 
 ### 🤵 For Users (Travelers)
-* **Discover Unique Stays**: Browse properties globally with interactive mapping (Leaflet/OpenStreetMap).
-* **Smart Category Filters**: Explore niche categories like Beachfront, Castles, Tiny Homes, and Trending.
-* **WanderLodge AI Concierge**: Built-in intelligent chatbot assistant to help guests find properties, answer questions, and provide immediate support anywhere on the platform.
+- **Discover Unique Stays:** Browse global listings on interactive maps powered by Leaflet and OpenStreetMap.
+- **Smart Category Filters:** Explore curated categories including Beachfront, Castles, Tiny Homes, and Trending.
+- **WanderLodge AI Concierge:** Built-in assistant helping guests discover properties and get instant answers across the platform.
 * **Dynamic Pricing Engine**: Accurate, real-time pricing calculated dynamically per-guest, per-night, inclusive of taxes and service fees.
 * **Instant Booking System**: Select available dates, specify guests (respecting property capacity), and lock in reservations.
 * **Digital Tickets & Invoices**: Access aesthetic, print-ready digital boarding passes (PNG) and professional invoices (PDF) directly from the user dashboard.
