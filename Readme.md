@@ -16,9 +16,9 @@
 - **Discover Unique Stays:** Browse global listings on interactive maps powered by Leaflet and OpenStreetMap.
 - **Smart Category Filters:** Explore curated categories including Beachfront, Castles, Tiny Homes, and Trending.
 - **WanderLodge AI Concierge:** Built-in assistant helping guests discover properties and get instant answers across the platform.
-* **Dynamic Pricing Engine**: Accurate, real-time pricing calculated dynamically per-guest, per-night, inclusive of taxes and service fees.
-* **Instant Booking System**: Select available dates, specify guests (respecting property capacity), and lock in reservations.
-* **Digital Tickets & Invoices**: Access aesthetic, print-ready digital boarding passes (PNG) and professional invoices (PDF) directly from the user dashboard.
+- **Dynamic Pricing Engine:** Real-time calculation per guest and per night, automatically accounting for taxes and service fees.
+- **Instant Booking System:** Date selection and capacity-aware guest validation to confirm reservations smoothly.
+- **Digital Tickets & Invoices:** Downloadable, print-ready boarding passes (PNG) and itemized invoices (PDF) from the traveler dashboard.
 * **Wishlist Management**: Save favorite properties to revisit later.
 * **Review & Rating System**: Leave reviews, rate stays, and view verified feedback from other guests.
 * **User Dashboard**: A central hub to manage upcoming trips, past bookings, and account settings.
