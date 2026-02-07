@@ -19,9 +19,9 @@
 - **Dynamic Pricing Engine:** Real-time calculation per guest and per night, automatically accounting for taxes and service fees.
 - **Instant Booking System:** Date selection and capacity-aware guest validation to confirm reservations smoothly.
 - **Digital Tickets & Invoices:** Downloadable, print-ready boarding passes (PNG) and itemized invoices (PDF) from the traveler dashboard.
-* **Wishlist Management**: Save favorite properties to revisit later.
-* **Review & Rating System**: Leave reviews, rate stays, and view verified feedback from other guests.
-* **User Dashboard**: A central hub to manage upcoming trips, past bookings, and account settings.
+- **Wishlist Management:** Bookmark favorite stays for quick comparison and future trip planning.
+- **Review & Rating System:** Submit stay ratings, write reviews, and browse feedback from previous guests.
+- **User Dashboard:** Centralized hub to track upcoming trips, past reservations, and account preferences.
 
 ### 🏠 For Hosts
 * **Comprehensive Analytics Dashboard**: Visualize property performance, total revenue, and booking trends through interactive charts and graphs.
