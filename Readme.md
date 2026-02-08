@@ -40,7 +40,6 @@
 | **Frontend Core** | React + Vite for fast UI rendering and module bundling |
 | **Styling & Icons** | Tailwind CSS and Lucide React for responsive, consistent UI |
 | **Exports & Charts** | html2canvas, jsPDF (tickets/invoices), and Recharts (host analytics) |
-
 | **Backend API** | Node.js & Express.js REST architecture |
 | **Database** | MongoDB & Mongoose schemas for listings, users, and bookings |
 | **Authentication** | JWT-based sessions and Passport authentication |
