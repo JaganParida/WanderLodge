@@ -24,9 +24,9 @@
 - **User Dashboard:** Centralized hub to track upcoming trips, past reservations, and account preferences.
 
 ### 🏠 For Hosts
-* **Comprehensive Analytics Dashboard**: Visualize property performance, total revenue, and booking trends through interactive charts and graphs.
-* **Property Management**: Effortlessly create, update, or delete property listings. Upload high-quality images and manage amenities.
-* **Reservation Control**: Full autonomy to Accept or Reject incoming booking requests.
+- **Comprehensive Analytics Dashboard:** Track property performance, total revenue, and booking trends with interactive charts.
+- **Property Management:** Create, edit, or remove listings with image uploads and structured amenity controls.
+- **Reservation Control:** Review incoming guest requests with one-click Accept and Reject actions.
 * **Automated Calendar Management**: Dates are automatically blocked off once a booking is confirmed, preventing double-bookings.
 * **Custom Confirmations**: Secure, custom-built confirmation modals replace native browser alerts for a premium feel.
 * **Host Profile Setup**: Manage host identity to build trust with potential guests.
