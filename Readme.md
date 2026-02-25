@@ -35,12 +35,11 @@
 
 ## 🛠️ Technology Stack
 
-**Frontend**
-* **React + Vite**: Lightning-fast UI rendering and module bundling.
-* **Tailwind CSS**: Modern, utility-first styling for a sleek, responsive, and highly aesthetic design.
-* **Lucide React**: Premium icon set for consistent visual language.
-* **html2canvas & jsPDF**: Client-side generation of high-quality downloadable tickets and invoices.
-* **Recharts**: Responsive charting library for host analytics.
+| Layer | Technologies & Purpose |
+| :--- | :--- |
+| **Frontend Core** | React + Vite for fast UI rendering and module bundling |
+| **Styling & Icons** | Tailwind CSS and Lucide React for responsive, consistent UI |
+| **Exports & Charts** | html2canvas, jsPDF (tickets/invoices), and Recharts (host analytics) |
 
 **Backend**
 * **Node.js & Express.js**: Robust API architecture.
