@@ -41,10 +41,9 @@
 | **Styling & Icons** | Tailwind CSS and Lucide React for responsive, consistent UI |
 | **Exports & Charts** | html2canvas, jsPDF (tickets/invoices), and Recharts (host analytics) |
 
-**Backend**
-* **Node.js & Express.js**: Robust API architecture.
-* **MongoDB & Mongoose**: Flexible, schema-based NoSQL database for managing listings, users, and bookings.
-* **JWT Authentication**: Secure, token-based user sessions.
+| **Backend API** | Node.js & Express.js REST architecture |
+| **Database** | MongoDB & Mongoose schemas for listings, users, and bookings |
+| **Authentication** | JWT-based sessions and Passport authentication |
 
 ---
 
