@@ -48,9 +48,10 @@
 ---
 
 ## 🚀 Architectural Highlights
-* **Responsive Layouts**: 100% mobile, tablet, and desktop friendly without layout breaks.
-* **Optimized Image Handling**: Cross-origin anonymous image loading ensures stable PDF/Ticket exports.
-* **State Management**: Complex, asynchronous React state handling using `useMemo`, `useEffect`, and Context API for peak performance.
+
+- **Responsive Layouts:** Adapted cleanly across mobile, tablet, and desktop viewports.
+- **Optimized Image Handling:** Cross-origin anonymous image loading for reliable PDF and PNG ticket exports.
+- **State Management:** Asynchronous React state coordinated via `useMemo`, `useEffect`, and the Context API.
 
 ---
 *© WanderLodge Inc. All Rights Reserved.*
