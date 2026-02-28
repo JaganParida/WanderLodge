@@ -54,4 +54,14 @@
 - **State Management:** Asynchronous React state coordinated via `useMemo`, `useEffect`, and the Context API.
 
 ---
-*© WanderLodge Inc. All Rights Reserved.*
+
+## 📁 Project Structure
+
+- `api/` — Serverless entrypoints for production deployment
+- `backend/` — Express API server, models, controllers, and middleware
+- `frontend/` — React + Vite client application
+- `scripts/` — Unified monorepo build helpers
+
+---
+
+*© 2026 WanderLodge. All Rights Reserved.*
